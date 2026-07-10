@@ -34,7 +34,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/dna.jpg?v=1",
+        url: "/image-dna.jpg",
         width: 1200,
         height: 630,
         alt: "SCC Group Cambodia",
