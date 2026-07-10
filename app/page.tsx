@@ -3,7 +3,6 @@ import HeroSection from "@/components/sections/hero";
 import AboutSection from "@/components/sections/about";
 import ServicesSection from "@/components/sections/services";
 import Footer from "@/components/footer";
-import GallerySection from "@/components/sections/gallery";
 
 export default function Home() {
   return (

@@ -17,21 +17,24 @@ const fontMono = Geist_Mono({
 // Add this metadata export
 export const metadata: Metadata = {
   metadataBase: new URL("https://www.scc-group.asia"),
+  verification: {
+    google: "DbbHfb-qkd9dtt780ovukRHViGqPS2GWJNtrOXKBLA8",
+  },
   title: {
     default: "SCC Group | Heat Insulation & Construction Materials",
-    template: "%s | SCC Group" // This will make page titles look like "About | SCC Group"
+    template: "%s | SCC Group" 
   },
-  description: "SCC Group provides high-quality products that solve core infrastructure problems in Cambodia, specializing in heat protection window films, rockwool, and heat protective paints.",
+  description: "SCC Group provides high-quality products that solve core infrastructure problems in Cambodia...",
   openGraph: {
     title: "SCC Group | High-Quality Products & Services",
-    description: "Contributing to the development of Cambodia since 2007 by importing and distributing premium heat insulation and construction materials.",
+    description: "Contributing to the development of Cambodia since 2007...",
     url: "https://www.scc-group.asia",
     siteName: "SCC Group",
     locale: "en_US",
     type: "website",
     images: [
       {
-        url: "https://www.scc-group.asia/DNA.jpg", 
+        url: "/dna.jpg", // Ensure this path is updated to a relative path too
         width: 1200,
         height: 630,
         alt: "SCC Group Cambodia",
