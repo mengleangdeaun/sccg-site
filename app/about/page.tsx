@@ -45,10 +45,10 @@ export default function AboutPage() {
         <div className="grid grid-cols-1 md:grid-cols-12 gap-12 mb-20">
           <div className="md:col-span-12 space-y-5 text-base sm:text-md text-zinc-600 dark:text-zinc-400">
             <p>
-              SCC Group is found through collaboration between Cambodia & Singapore investors[cite: 1]. The team want to contribute to the development of Cambodia through business activities that solve major problems in the country since 2007[cite: 1]. Due to hot weather in Cambodia , the team decided to focus on controlling heat as key focus[cite: 1]. Over the years , the company imported and distributes various products including heat protection window films, rockwool & glass wool , acoustic foam , heat protective paints , roofing sheeting etc[cite: 1]. 
+              SCC Group is found through collaboration between Cambodia & Singapore investors. The team want to contribute to the development of Cambodia through business activities that solve major problems in the country since 2007. Due to hot weather in Cambodia , the team decided to focus on controlling heat as key focus. Over the years , the company imported and distributes various products including heat protection window films, rockwool & glass wool , acoustic foam , heat protective paints , roofing sheeting etc. 
             </p>
             <p>
-              The team is looking to expand further to be the leading company to offer value to customers through quality products and services[cite: 1]. Our main product includes heat insulation ,constructions materials and other materials and services[cite: 1].
+              The team is looking to expand further to be the leading company to offer value to customers through quality products and services. Our main product includes heat insulation ,constructions materials and other materials and services.
             </p>
           </div>
         </div>
@@ -68,7 +68,7 @@ export default function AboutPage() {
             </div>
             <p className="text-base font-medium text-red-600 dark:text-red-400 mb-2">MISSION</p>
             <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              We offer high-quality products and services that solve core infrastructure problems for our customers[cite: 1].
+              We offer high-quality products and services that solve core infrastructure problems for our customers.
             </p>
           </div>
 
@@ -81,7 +81,7 @@ export default function AboutPage() {
             </div>
             <p className="text-base font-medium text-red-600 dark:text-red-400 mb-2">VISION</p>
             <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              To make permanent, compounding positive changes to the lives of the people where we operate our business[cite: 1].
+              To make permanent, compounding positive changes to the lives of the people where we operate our business.
             </p>
           </div>
 
@@ -94,7 +94,7 @@ export default function AboutPage() {
             </div>
             <p className="text-base font-medium text-red-600 dark:text-red-400 mb-2">THE DREAM</p>
             <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-             SCC Group will be a vibrant international company that combines people with great talents from different culture and expertise to make meaningful and valuable products, services that will improve the quality of life for our customers[cite: 1].
+             SCC Group will be a vibrant international company that combines people with great talents from different culture and expertise to make meaningful and valuable products, services that will improve the quality of life for our customers.
             </p>
           </div>
         </div>
