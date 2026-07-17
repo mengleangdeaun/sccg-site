@@ -58,6 +58,20 @@ export default function AboutPage() {
           <span className="w-2 h-2 bg-red-600 inline-block mb-1"></span> Philosophy
         </p>
         <div className="grid grid-cols-1 md:grid-cols-3 border  mb-20">
+
+
+          {/* Vision */}
+          <div className="p-7 border-b md:border-b-0 md:border-r bg-white dark:bg-zinc-950">
+            <div className="w-8 h-8 bg-red-50 dark:bg-red-950/40 flex items-center justify-center mb-5">
+              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="square" strokeLinejoin="miter" className="text-red-600 dark:text-red-500">
+                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
+              </svg>
+            </div>
+            <p className="text-base font-medium text-red-600 dark:text-red-400 mb-2">VISION</p>
+            <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
+              To make permanent, compounding positive changes to the lives of the people where we operate our business.
+            </p>
+          </div>
           
           {/* Mission */}
           <div className="p-7 border-b md:border-b-0 md:border-r bg-white dark:bg-zinc-950">
@@ -72,18 +86,6 @@ export default function AboutPage() {
             </p>
           </div>
 
-          {/* Vision */}
-          <div className="p-7 border-b md:border-b-0 md:border-r bg-white dark:bg-zinc-950">
-            <div className="w-8 h-8 bg-red-50 dark:bg-red-950/40 flex items-center justify-center mb-5">
-              <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.75" strokeLinecap="square" strokeLinejoin="miter" className="text-red-600 dark:text-red-500">
-                <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/>
-              </svg>
-            </div>
-            <p className="text-base font-medium text-red-600 dark:text-red-400 mb-2">VISION</p>
-            <p className="text-sm leading-relaxed text-zinc-600 dark:text-zinc-400">
-              To make permanent, compounding positive changes to the lives of the people where we operate our business.
-            </p>
-          </div>
 
           {/* Dream */}
           <div className="p-7 bg-white dark:bg-zinc-950">

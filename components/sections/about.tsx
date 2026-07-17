@@ -34,13 +34,14 @@ export default function AboutSection() {
         {/* Three core points */}
         <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mt-12 pt-12 border-t border-zinc-200 dark:border-white/10">
           {[
-            {
-              title: "Mission",
-              text: "We offer high quality products and services that solve problems to our customers.",
-            },
+
             {
               title: "Vision",
               text: "To make positive changes to the lives of people where we operate our business.",
+            },
+            {
+              title: "Mission",
+              text: "We offer high quality products and services that solve problems to our customers.",
             },
             {
               title: "The Dream",
