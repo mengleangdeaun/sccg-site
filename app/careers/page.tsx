@@ -189,7 +189,7 @@ export default function CareersPage() {
 
           <div className="relative z-10 self-start md:self-auto">
             <Link
-              href="https://la3la3.site/careers"
+              href="https://hr.scc-group.asia/careers"
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center gap-3 px-8 py-4 bg-red-600 hover:bg-red-500 text-white text-xs font-bold uppercase tracking-[0.2em] transition-all rounded-none shadow-[0_0_15px_rgba(220,38,38,0.2)] hover:shadow-[0_0_25px_rgba(220,38,38,0.4)]"
