@@ -11,6 +11,16 @@ export default function Home() {
       {/* Laravel-Style Engineering Grid Background */}
       {/* <div className="absolute inset-0 z-0 pointer-events-none bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)]"></div> */}
 
+      {/* Desktop-only preload for hero graphic — avoids blocking mobile bandwidth */}
+      <link
+        rel="preload"
+        as="image"
+        href="/Cambodia2.svg"
+        type="image/svg+xml"
+        media="(min-width: 1024px)"
+        fetchPriority="high"
+      />
+
       <Navbar />
       
 {/* 1. Un-constrain main, but force overflow-x-hidden to stop horizontal scrollbars */}

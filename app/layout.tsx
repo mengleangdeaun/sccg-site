@@ -7,11 +7,13 @@ import { cn } from "@/lib/utils";
 const kantumruyPro = Kantumruy_Pro({
   subsets: ["khmer"],
   variable: "--font-khmer",
+  display: "swap",
 })
 
 const fontMono = Geist_Mono({
   subsets: ["latin"],
   variable: "--font-mono",
+  display: "swap",
 })
 
 // Add this metadata export

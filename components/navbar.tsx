@@ -1,37 +1,21 @@
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
-import { usePathname } from "next/navigation"; // <-- 1. Native Next.js Route Reader
+import { usePathname } from "next/navigation";
+import { useTheme } from "next-themes";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const pathname = usePathname(); // e.g. returns "/services"
+  const pathname = usePathname();
+  const { resolvedTheme, setTheme } = useTheme();
 
   const toggleMenu = () => setIsOpen(!isOpen);
 
   const toggleTheme = () => {
-    document.documentElement.classList.toggle("dark");
+    setTheme(resolvedTheme === "dark" ? "light" : "dark");
   };
-
-  useEffect(() => {
-    const handleKeyDown = (e: KeyboardEvent) => {
-      if (
-        e.target instanceof HTMLInputElement ||
-        e.target instanceof HTMLTextAreaElement ||
-        (e.target as HTMLElement).isContentEditable
-      ) {
-        return;
-      }
-      if (e.key.toLowerCase() === "d") {
-        toggleTheme();
-      }
-    };
-
-    window.addEventListener("keydown", handleKeyDown);
-    return () => window.removeEventListener("keydown", handleKeyDown);
-  }, []);
 
   const navLinks = [
     { name: "Home", href: "/" },
@@ -51,6 +35,7 @@ export default function Navbar() {
               alt="SCC Group Logo"
               width={120}
               height={120}
+              sizes="96px"
               priority
               className="w-24 h-24 object-contain"
             />

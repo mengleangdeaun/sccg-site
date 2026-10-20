@@ -21,6 +21,11 @@
   animation-play-state: paused;
 }
 
+@utility content-visibility-auto {
+  content-visibility: auto;
+  contain-intrinsic-size: 1px 500px;
+}
+
 /* 2. Register 3D Isometric Engine (Generates hover: & dark: variants automatically) */
 @utility perspective-2000 {
   perspective: 2000px;

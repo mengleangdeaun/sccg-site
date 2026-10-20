@@ -48,7 +48,9 @@ We offer high-quality, scientifically verified materials and integration service
               alt="Cambodia Map" 
               width={500}
               height={500}
-              priority
+              loading="eager"
+              fetchPriority="high"
+              style={{ width: "auto", height: "auto" }}
               className="relative z-10 w-full h-full max-h-[420px] object-contain transition-all duration-700 hover:scale-[1.03] dark:opacity-90 dark:brightness-[1.1] filter"
             />
           </div>

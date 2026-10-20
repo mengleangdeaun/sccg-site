@@ -4,7 +4,7 @@ export default function Footer() {
   const currentYear = new Date().getFullYear();
 
   return (
-    <footer className="relative bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 border-t border-zinc-200 dark:border-white/10 transition-colors duration-300 font-sans selection:bg-red-500 selection:text-white">
+    <footer className="relative bg-zinc-50 dark:bg-zinc-950 text-zinc-900 dark:text-zinc-100 border-t border-zinc-200 dark:border-white/10 transition-colors duration-300 font-sans selection:bg-red-500 selection:text-white content-visibility-auto">
       
       {/* =========================================================
           1. COMPACT SLOGAN BAR (Side-by-Side on Desktop)
@@ -14,7 +14,7 @@ export default function Footer() {
 
         <div className="max-w-7xl px-6 mx-auto flex flex-col md:flex-row md:items-center justify-between gap-6 relative z-10">
           <div>
-            <h2 className="text-3xl sm:text-4xl md:text-5xl font-black tracking-tight uppercase leading-none text-zinc-900 dark:text-white">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold tracking-tight uppercase leading-none text-zinc-900 dark:text-white">
               Keep Doing.{" "}
               {/* CRITICAL FIX: Shifted to from-red-700 via-red-600 to-red-700 for accessible light mode contrast */}
               <span className="text-transparent bg-clip-text bg-linear-to-r from-red-600 via-red-500 to-red-600 dark:from-red-500 dark:via-red-500 dark:to-red-600">

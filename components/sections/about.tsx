@@ -4,7 +4,7 @@ export default function AboutSection() {
   return (
     <section
       id="about"
-      className="py-24 border-t border-zinc-200 dark:border-white/10 relative"
+      className="py-24 border-t border-zinc-200 dark:border-white/10 relative content-visibility-auto"
     >
       <div className="max-w-4xl mx-auto text-center space-y-8">
 

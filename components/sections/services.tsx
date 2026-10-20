@@ -11,7 +11,7 @@ export default function ServicesSection() {
   const tickerItems = [...verticals, ...verticals];
 
   return (
-    <section id="services" className="pt-6 pb-24 relative">
+    <section id="services" className="pt-6 pb-24 relative content-visibility-auto">
       
       {/* Top Border with Red Intersect Nodes */}
       <div className="relative border-t border-zinc-200 dark:border-white/10 w-full flex">
@@ -25,7 +25,7 @@ export default function ServicesSection() {
         <div className="md:w-[320px] shrink-0 border-r border-zinc-200 dark:border-white/10 bg-zinc-50 dark:bg-zinc-900/20 p-8 flex flex-col justify-center relative z-10">
         
           <Link href="/services" className="group block">
-            <span className="text-[11px] font-mono tracking-widest text-zinc-500 uppercase block mb-2">
+            <span className="text-[11px] font-mono tracking-widest text-zinc-700 dark:text-zinc-300 uppercase block mb-2">
               Supply Taxonomy
             </span>
             <span className="text-sm font-semibold tracking-wide text-zinc-900 dark:text-white uppercase group-hover:text-red-600 dark:group-hover:text-red-500 transition-colors flex items-center justify-between">
