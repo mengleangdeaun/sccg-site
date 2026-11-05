@@ -24,10 +24,10 @@ We offer high-quality, scientifically verified materials and integration service
 
           <div className="flex flex-wrap items-center gap-4 pt-4">
             <Link
-              href="/services"
+              href="/solutions"
               className="px-6 py-3.5 bg-red-600 text-white text-sm font-medium tracking-wide hover:bg-red-500 transition-colors border border-red-600 rounded-none flex items-center gap-2"
             >
-              Explore Service <span aria-hidden="true">&rarr;</span>
+              Explore Solutions <span aria-hidden="true">&rarr;</span>
             </Link>
             <Link
               href="/about"
