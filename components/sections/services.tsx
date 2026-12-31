@@ -1,72 +1,71 @@
-import Link from "next/link";
+import Link from "next/link"
+import { ArrowRight, Building2, Car, HeartPulse } from "lucide-react"
+import { Container, SectionHeading } from "@/components/page-header"
+import { IconTile } from "@/components/icon-tile"
+import { Card, CardContent } from "@/components/ui/card"
+import { ChipList } from "@/components/ui/chip"
+import { solutionsData } from "@/app/solutions/data/solutionsData"
 
-const solutionHighlights = [
-  "Window Film",
-  "Car Care & Ceramic Coating",
-  "Heat Insulation",
-  "Sound Insulation",
-  "Roofing Systems",
-  "Waterproofing",
-  "Geosystems",
-  "Subsurface Drainage",
-  "Healthcare Supplements",
-  "Cough & Cold Solutions",
-  "Technical Surfacing",
-  "Dry Construction",
-];
+const sectors = {
+  automotive: {
+    icon: Car,
+    highlights: ["Window film", "Car care & ceramic coating"],
+  },
+  "building-materials": {
+    icon: Building2,
+    highlights: [
+      "Heat insulation",
+      "Sound insulation",
+      "Roofing systems",
+      "Waterproofing",
+      "Geosystems",
+      "Subsurface drainage",
+      "Technical surfacing",
+      "Dry construction",
+    ],
+  },
+  healthcare: {
+    icon: HeartPulse,
+    highlights: ["Healthcare supplements", "Cough & cold solutions"],
+  },
+}
 
 export default function ServicesSection() {
-  const tickerItems = [...solutionHighlights, ...solutionHighlights];
-
   return (
-    <section id="solutions" className="pt-6 pb-24 relative content-visibility-auto">
-      {/* Top Border with Red Intersect Nodes */}
-      <div className="relative border-t border-zinc-200 dark:border-white/10 w-full flex">
-        <div className="absolute -top-1 left-0 w-2 h-2 bg-red-600"></div>
-        <div className="absolute -top-1 right-0 w-2 h-2 bg-red-600"></div>
-      </div>
-
-      <div className="flex flex-col md:flex-row border-b border-zinc-200 dark:border-white/10 relative">
-        {/* Left Fixed Block */}
-        <div className="md:w-[320px] shrink-0 border-r border-zinc-200 dark:border-white/10 bg-zinc-50 dark:bg-zinc-900/20 p-8 flex flex-col justify-center relative z-10">
-          <Link href="/solutions" className="group block">
-            <span className="text-[11px] font-mono tracking-widest text-zinc-700 dark:text-zinc-300 uppercase block mb-2">
-              Commercial Solutions
-            </span>
-            <span className="text-sm font-semibold tracking-wide text-zinc-900 dark:text-white uppercase group-hover:text-red-600 dark:group-hover:text-red-500 transition-colors flex items-center justify-between">
-              Explore 3 Sectors
-              <span className="font-mono transform transition-transform duration-300 group-hover:translate-x-1">
-                &rarr;
-              </span>
-            </span>
-          </Link>
+    <section id="solutions">
+      <Container className="py-12">
+        <SectionHeading
+          title="Commercial solutions"
+          description="Explore our 3 sectors."
+        />
+        <div className="grid gap-4 lg:grid-cols-3">
+          {solutionsData.map((pillar) => {
+            const { icon, highlights } = sectors[pillar.id]
+            return (
+              <Card key={pillar.id}>
+                <CardContent className="flex h-full flex-col">
+                  <IconTile icon={icon} />
+                  <h3 className="mt-4 text-lg font-semibold">{pillar.title}</h3>
+                  <p className="mt-1 mb-5 text-muted-foreground">
+                    {pillar.tagline}
+                  </p>
+                  <ChipList items={highlights} />
+                  <Link
+                    href={`/solutions#${pillar.anchor}`}
+                    className="group mt-auto inline-flex items-center gap-1.5 self-start rounded-sm pt-6 font-medium text-primary underline-offset-4 hover:underline"
+                  >
+                    View {pillar.shortTitle.toLowerCase()}
+                    <ArrowRight
+                      className="size-4 transition-transform group-hover:translate-x-0.5"
+                      aria-hidden
+                    />
+                  </Link>
+                </CardContent>
+              </Card>
+            )
+          })}
         </div>
-
-        {/* Right Scrolling Marquee Track */}
-        <div className="flex-1 overflow-hidden bg-white/50 dark:bg-zinc-950/50 backdrop-blur-sm flex items-center relative">
-          {/* Gradient masks to fade the edges of the scrolling track */}
-          <div className="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-white dark:from-zinc-950 to-transparent z-10 pointer-events-none"></div>
-          <div className="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-white dark:from-zinc-950 to-transparent z-10 pointer-events-none"></div>
-
-          <div className="flex w-max animate-marquee">
-            {tickerItems.map((item, i) => (
-              <div
-                key={i}
-                className="w-64 flex-shrink-0 border-r border-zinc-200 dark:border-white/10 py-8 px-6 flex items-center justify-center hover:bg-zinc-50 dark:hover:bg-zinc-900/50 transition-colors cursor-default"
-              >
-                <span className="text-sm font-bold tracking-tight text-zinc-800 dark:text-zinc-200 uppercase text-center">
-                  {item}
-                </span>
-              </div>
-            ))}
-          </div>
-        </div>
-      </div>
-
-      {/* Bottom Border Red Intersect Node */}
-      <div className="relative w-full">
-        <div className="absolute -top-1 left-[320px] w-2 h-2 bg-red-600 hidden md:block"></div>
-      </div>
+      </Container>
     </section>
-  );
+  )
 }

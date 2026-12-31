@@ -1,7 +1,8 @@
-import { Metadata } from "next";
-import Footer from "@/components/footer";
-import Navbar from "@/components/navbar";
-import Link from "next/link";
+import { Metadata } from "next"
+import { ArrowUpRight } from "lucide-react"
+import { Container, PageHeader, SectionHeading } from "@/components/page-header"
+import { Button } from "@/components/ui/button"
+import { Card, CardContent } from "@/components/ui/card"
 
 // Export the metadata for the Careers page
 export const metadata: Metadata = {
@@ -19,7 +20,6 @@ interface DepartmentMission {
   dept: string;
   en: string;
   kh: string;
-  highlight?: boolean;
 }
 
 const mandates: DepartmentMission[] = [
@@ -79,134 +79,53 @@ const mandates: DepartmentMission[] = [
   },
 ];
 
+const careersUrl = "https://hr.scc-group.asia/careers"
+
 export default function CareersPage() {
   return (
-    <div className="relative min-h-screen bg-gray-100 dark:bg-neutral-900 text-gray-900 dark:text-gray-50 font-sans selection:bg-red-500 selection:text-white antialiased transition-colors duration-300">
-      
-      {/* Laravel-Style Background Blueprint Grid */}
-      <div className="absolute inset-0 z-0 pointer-events-none bg-[linear-gradient(to_right,#80808012_1px,transparent_1px),linear-gradient(to_bottom,#80808012_1px,transparent_1px)] bg-[size:24px_24px] [mask-image:radial-gradient(ellipse_80%_50%_at_50%_0%,#000_70%,transparent_110%)]"></div>
+    <Container className="pt-10 pb-20">
+      <PageHeader
+        title="Join our team"
+        description="We build human capital through structured hiring, intensive onboarding, and performance-based promotion."
+      />
 
-      <Navbar />
-
-      <main className="relative z-10 max-w-7xl mx-auto px-6 pt-24 pb-24">
-        
-        <div className="mb-8 pb-8">
-          <Link
-            href="/"
-            className="inline-flex items-center px-3 py-2 gap-2 text-sm font-bold text-red-500 hover:text-red-600 transition-colors mb-8 uppercase"
-          >
-            {/* Fixed SVG attributes: fill-rule -> fillRule, clip-rule -> clipRule */}
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" color="currentColor" fill="none" viewBox="0 0 24 24"><path fillRule="evenodd" clipRule="evenodd" d="M10.5303 5.46967C10.8232 5.76256 10.8232 6.23744 10.5303 6.53033L5.81066 11.25H20C20.4142 11.25 20.75 11.5858 20.75 12C20.75 12.4142 20.4142 12.75 20 12.75H5.81066L10.5303 17.4697C10.8232 17.7626 10.8232 18.2374 10.5303 18.5303C10.2374 18.8232 9.76256 18.8232 9.46967 18.5303L3.46967 12.5303C3.17678 12.2374 3.17678 11.7626 3.46967 11.4697L9.46967 5.46967C9.76256 5.17678 10.2374 5.17678 10.5303 5.46967Z" fill="currentColor"></path></svg> Return
-          </Link>
-
-          <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-end">
-            
-            {/* Left 7 Columns: Massive Editorial Typography */}
-            <div className="lg:col-span-7 space-y-4">
-              <h1 className="text-5xl md:text-7xl font-bold tracking-tighter text-zinc-900 dark:text-white">
-                Join
-                <span className="text-red-600"> Our Team</span>
-              </h1>
-            </div>
-
-            {/* Right 5 Columns: Quoted Spec anchored to the H1 Baseline */}
-            <div className="lg:col-span-5 space-y-6 lg:pb-1">
-              <p className="text-base sm:text-md text-left md:text-right text-zinc-600 dark:text-zinc-400  border-r-4 border-red-600 pr-4 font-sans">
-                We build human capital through structured hiring, intensive onboarding, and performance-based promotion.
-              </p>
-            </div>
-
-          </div>
-          
+      <section className="mb-16">
+        <SectionHeading title="Departmental missions" />
+        <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          {mandates.map((item) => (
+            <Card key={item.id}>
+              <CardContent className="flex h-full flex-col">
+                <h3 className="text-base font-semibold">{item.dept}</h3>
+                <p className="mt-2 mb-5">{item.en}</p>
+                <p
+                  lang="km"
+                  className="mt-auto border-t pt-4 text-muted-foreground"
+                >
+                  {item.kh}
+                </p>
+              </CardContent>
+            </Card>
+          ))}
         </div>
+      </section>
 
-        {/* =========================================================
-            2. THE 3x3 DEPARTMENTAL MANDATES MATRIX
-        ========================================================== */}
-        <div className="mb-24">
-          <div className="flex items-center justify-between mb-8">
-            <p className="font-mono text-lg sm:text-xl tracking-widest font-bold uppercase text-red-600 dark:text-red-500">
-              <span className="w-2 h-2 bg-red-600 inline-block mb-1"></span> Departmental Mission Matrix
-            </p> 
-          </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {mandates.map((item) => (
-              <div
-                key={item.id}
-                className={`group p-8 bg-white dark:bg-zinc-950 backdrop-blur-sm border transition-all duration-300 relative flex flex-col justify-between rounded-none ${
-                  item.highlight
-                    ? "border-red-600/60 dark:border-red-500/50 bg-red-50/20 dark:bg-red-950/10"
-                    : "border-zinc-200 dark:border-white/10 hover:border-zinc-400 dark:hover:border-white/30"
-                }`}
-              >
-                 <div className="absolute right-0 bottom-0 w-12 h-3 bg-red-500" />
-                {/* Interactive Top Border Glow */}
-                <div className="absolute top-0 left-0 w-full h-[2px] bg-red-600 scale-x-0 group-hover:scale-x-100 transition-transform origin-left duration-300"></div>
-
-                <div>
-                  <div className="flex items-start justify-between mb-6">
-                    <div>
-                      <h3 className="text-base font-bold tracking-tight text-red-600 dark:text-red-500 uppercase">
-                        {item.dept}
-                      </h3>
-                    </div>
-                  </div>
-
-                  {/* English Mandate (Primary) */}
-                  <p className="text-xs font-medium text-zinc-600 dark:text-zinc-400 leading-relaxed mb-6">
-                    &quot;{item.en}&quot;
-                  </p>
-                </div>
-
-                {/* Khmer Mandate (Secondary Translation) */}
-                <div className="pt-4 border-t border-zinc-100 dark:border-white/5 mt-auto">
-                  <p className="text-xs font-semibold text-zinc-600 dark:text-zinc-400 leading-normal font-sans">
-                    {item.kh}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-
-        {/* =========================================================
-            3. VACANCY PORTAL GATEWAY
-        ========================================================== */}
-        <div className="p-8 bg-zinc-50 dark:bg-zinc-900/40 border border-zinc-200 dark:border-white/10 rounded-none flex flex-col md:flex-row md:items-center justify-between gap-8 relative overflow-hidden">
-          
-          {/* Subtle Red Ambient Glow */}
-          <div className="absolute top-0 right-0 w-96 h-full bg-red-600/5 blur-[100px] pointer-events-none z-0"></div>
-
-          <div className="space-y-2 relative z-10">
-            <h2 className="text-2xl font-bold tracking-tight text-zinc-900 dark:text-white uppercase">
-              Interesting Opportunity
-            </h2>
-            <p className="text-xs text-zinc-500 dark:text-zinc-400 font-light">
-              View open vacancies and submit dossiers directly through our recruitment platform.
+      <Card>
+        <CardContent className="flex flex-col justify-between gap-6 md:flex-row md:items-center">
+          <div>
+            <h2 className="text-xl font-semibold">Interesting opportunity</h2>
+            <p className="mt-1 text-muted-foreground">
+              View open vacancies and submit dossiers directly through our
+              recruitment platform.
             </p>
           </div>
-
-          <div className="relative z-10 self-start md:self-auto">
-            <Link
-              href="https://hr.scc-group.asia/careers"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group inline-flex items-center gap-3 px-8 py-4 bg-red-600 hover:bg-red-500 text-white text-xs font-bold uppercase tracking-[0.2em] transition-all rounded-none shadow-[0_0_15px_rgba(220,38,38,0.2)] hover:shadow-[0_0_25px_rgba(220,38,38,0.4)]"
-            >
-              Explore Our Careers
-              <span className=" transform transition-transform duration-300 group-hover:translate-x-1">
-                &rarr;
-              </span>
-            </Link>
-          </div>
-
-        </div>
-
-      </main>
-      
-      <Footer />
-
-    </div>
-  );
+          <Button asChild size="lg" className="self-start md:self-auto">
+            <a href={careersUrl} target="_blank" rel="noopener noreferrer">
+              Explore our careers
+              <ArrowUpRight aria-hidden />
+            </a>
+          </Button>
+        </CardContent>
+      </Card>
+    </Container>
+  )
 }
