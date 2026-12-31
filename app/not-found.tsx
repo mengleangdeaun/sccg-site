@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { ArrowLeft } from "lucide-react"
+import { ArrowLeftIcon } from "@solar-icons/react/linear"
 import { Button } from "@/components/ui/button"
 import { Container } from "@/components/page-header"
 
@@ -13,7 +13,7 @@ export default function NotFound() {
       </p>
       <Button asChild className="mt-8">
         <Link href="/">
-          <ArrowLeft aria-hidden />
+          <ArrowLeftIcon aria-hidden />
           Return to home
         </Link>
       </Button>

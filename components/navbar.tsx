@@ -5,7 +5,14 @@ import Link from "next/link"
 import Image from "next/image"
 import { usePathname } from "next/navigation"
 import { useTheme } from "next-themes"
-import { ArrowRight, ChevronDown, Menu, Moon, Sun, X } from "lucide-react"
+import {
+  AltArrowDownIcon,
+  ArrowRightIcon,
+  CloseIcon,
+  HamburgerMenuIcon,
+  MoonIcon,
+  Sun2Icon,
+} from "@solar-icons/react/linear"
 import { Dialog } from "radix-ui"
 import { solutionsData } from "@/app/solutions/data/solutionsData"
 import { Button } from "@/components/ui/button"
@@ -43,8 +50,8 @@ function ThemeToggle() {
       title="Switch between light and dark"
       onClick={() => setTheme(resolvedTheme === "dark" ? "light" : "dark")}
     >
-      <Moon className="dark:hidden" aria-hidden />
-      <Sun className="hidden dark:block" aria-hidden />
+      <MoonIcon className="dark:hidden" aria-hidden />
+      <Sun2Icon className="hidden dark:block" aria-hidden />
     </Button>
   )
 }
@@ -118,7 +125,7 @@ function SolutionsMenu({ pathname }: { pathname: string }) {
           }}
           className="flex h-9 items-center rounded-lg pr-2.5 pl-1"
         >
-          <ChevronDown
+          <AltArrowDownIcon
             className={cn(
               "size-4 transition-transform duration-200",
               open && "rotate-180"
@@ -174,7 +181,7 @@ function SolutionsMenu({ pathname }: { pathname: string }) {
               className="inline-flex items-center gap-1.5 rounded-sm text-sm font-medium text-primary underline-offset-4 hover:underline"
             >
               Explore all solutions
-              <ArrowRight className="size-4" aria-hidden />
+              <ArrowRightIcon className="size-4" aria-hidden />
             </Link>
           </div>
         </div>
@@ -192,7 +199,7 @@ function MobileMenu({ pathname }: { pathname: string }) {
     <Dialog.Root open={open} onOpenChange={setOpen}>
       <Dialog.Trigger asChild>
         <Button variant="ghost" size="icon" aria-label="Open menu">
-          <Menu aria-hidden />
+          <HamburgerMenuIcon aria-hidden />
         </Button>
       </Dialog.Trigger>
       <Dialog.Portal>
@@ -208,7 +215,7 @@ function MobileMenu({ pathname }: { pathname: string }) {
             </Dialog.Title>
             <Dialog.Close asChild>
               <Button variant="ghost" size="icon" aria-label="Close menu">
-                <X aria-hidden />
+                <CloseIcon aria-hidden />
               </Button>
             </Dialog.Close>
           </div>
@@ -242,7 +249,7 @@ function MobileMenu({ pathname }: { pathname: string }) {
                       onClick={() => setSolutionsOpen(!solutionsOpen)}
                       className="flex size-11 items-center justify-center rounded-lg text-muted-foreground transition-colors hover:bg-accent"
                     >
-                      <ChevronDown
+                      <AltArrowDownIcon
                         className={cn(
                           "size-4 transition-transform duration-200",
                           solutionsOpen && "rotate-180"

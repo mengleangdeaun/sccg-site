@@ -1,6 +1,6 @@
 import Link from "next/link"
 import Image from "next/image"
-import { ArrowRight } from "lucide-react"
+import { ArrowRightIcon } from "@solar-icons/react/linear"
 import { Button } from "@/components/ui/button"
 import { Container } from "@/components/page-header"
 
@@ -23,7 +23,7 @@ export default function HeroSection() {
             <Button asChild size="lg">
               <Link href="/solutions">
                 Explore solutions
-                <ArrowRight aria-hidden />
+                <ArrowRightIcon aria-hidden />
               </Link>
             </Button>
             <Button asChild size="lg" variant="secondary">

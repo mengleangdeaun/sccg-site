@@ -1,4 +1,4 @@
-import { SccIcon } from "@/components/scc-icons"
+import { AnimatedIcon } from "@/components/animated-icon"
 import { Card, CardContent } from "@/components/ui/card"
 
 const values = [
@@ -40,7 +40,7 @@ export default function CoreValues() {
       <CardContent className="grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
         {values.map(({ icon, name, desc }) => (
           <div key={name} data-icon-host className="flex gap-4">
-            <SccIcon name={icon} className="shrink-0" />
+            <AnimatedIcon name={icon} className="shrink-0" />
             <div>
               <h3 className="text-base font-semibold">{name}</h3>
               <p className="mt-1 text-muted-foreground">{desc}</p>

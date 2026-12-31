@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { ArrowRight } from "lucide-react"
+import { ArrowRightIcon } from "@solar-icons/react/linear"
 import { Container, SectionHeading } from "@/components/page-header"
 import { IconTile } from "@/components/icon-tile"
 import { Card, CardContent } from "@/components/ui/card"
@@ -55,7 +55,7 @@ export default function ServicesSection() {
                     className="group mt-auto inline-flex items-center gap-1.5 self-start rounded-sm pt-6 font-medium text-primary underline-offset-4 hover:underline"
                   >
                     View {pillar.shortTitle.toLowerCase()}
-                    <ArrowRight
+                    <ArrowRightIcon
                       className="size-4 transition-transform group-hover:translate-x-0.5"
                       aria-hidden
                     />

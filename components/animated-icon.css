@@ -1,0 +1,173 @@
+/* Motion for the icons in animated-icon.tsx. At rest an icon is complete and still: it only
+   moves while its wrapper has data-playing, so no motion setting can leave a part hidden. */
+.animated-icon[data-playing] {
+  &[data-icon="vision"] svg {
+    animation: icon-blink 2.4s ease-in-out;
+    & > :last-child {
+      animation: icon-look 2.4s ease-in-out;
+    }
+  }
+  &[data-icon="mission"] svg {
+    animation: icon-aim 2.4s ease-in-out;
+  }
+  &[data-icon="dream"] svg {
+    animation: icon-launch 2.4s ease-in-out;
+  }
+  &[data-icon="automotive"] svg {
+    animation: icon-drive 2.4s ease-in-out;
+  }
+  &[data-icon="building"] svg {
+    transform-origin: bottom;
+    animation: icon-rise 1.2s ease-out;
+  }
+  &:is([data-icon="healthcare"], [data-icon="ethic"]) svg {
+    animation: icon-beat 1.2s ease-in-out 2;
+  }
+  &:is([data-icon="integrity"], [data-icon="accountability"]) svg {
+    animation: icon-pop 0.7s ease-out;
+    & > :nth-child(2) {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: icon-stamp 0.7s ease-out 0.5s backwards;
+    }
+  }
+  &[data-icon="fairness"] svg {
+    transform-origin: 50% 10%;
+    animation: icon-tilt 2.4s ease-in-out;
+  }
+  &[data-icon="responsibility"] svg > :last-child {
+    animation: icon-lift 1.2s ease-in-out 2;
+  }
+  &[data-icon="transparency"] svg {
+    animation: icon-search 2.4s ease-in-out;
+  }
+}
+
+@keyframes icon-blink {
+  8%,
+  16%,
+  78%,
+  88% {
+    transform: none;
+  }
+  12%,
+  83% {
+    transform: scaleY(0.1);
+  }
+}
+@keyframes icon-look {
+  20%,
+  78% {
+    transform: none;
+  }
+  32%,
+  44% {
+    transform: translateX(-3px);
+  }
+  56%,
+  68% {
+    transform: translateX(3px);
+  }
+}
+@keyframes icon-aim {
+  35%,
+  50% {
+    transform: rotate(90deg) scale(0.8);
+  }
+  65% {
+    transform: rotate(90deg) scale(1.15);
+  }
+  80%,
+  to {
+    transform: rotate(90deg);
+  }
+}
+@keyframes icon-launch {
+  8%,
+  24% {
+    transform: translate(-2px, 2px) rotate(-3deg);
+  }
+  16%,
+  32% {
+    transform: translate(-2px, 2px) rotate(3deg);
+  }
+  60% {
+    transform: translate(6px, -6px);
+  }
+}
+@keyframes icon-drive {
+  15%,
+  45%,
+  75% {
+    transform: translateY(-2px) rotate(-2deg);
+  }
+  30%,
+  60%,
+  90% {
+    transform: translateY(1px) rotate(2deg);
+  }
+}
+@keyframes icon-rise {
+  from {
+    transform: scaleY(0);
+  }
+  60% {
+    transform: scaleY(1.1);
+  }
+  80% {
+    transform: scaleY(0.97);
+  }
+}
+@keyframes icon-beat {
+  20%,
+  50% {
+    transform: scale(1.14);
+  }
+  35%,
+  70% {
+    transform: scale(1);
+  }
+}
+@keyframes icon-pop {
+  from {
+    transform: scale(0.8);
+  }
+  60% {
+    transform: scale(1.08);
+  }
+}
+@keyframes icon-stamp {
+  from {
+    transform: scale(0);
+  }
+  60% {
+    transform: scale(1.4);
+  }
+}
+@keyframes icon-tilt {
+  20% {
+    transform: rotate(-12deg);
+  }
+  45% {
+    transform: rotate(10deg);
+  }
+  70% {
+    transform: rotate(-5deg);
+  }
+}
+@keyframes icon-lift {
+  50% {
+    transform: translateY(-2px) scale(1.05);
+  }
+}
+@keyframes icon-search {
+  25% {
+    transform: translate(-4px, 2px);
+  }
+  50% {
+    transform: translate(1px, 5px);
+  }
+  75% {
+    transform: translate(4px, 0);
+  }
+}

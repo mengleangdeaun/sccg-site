@@ -1,5 +1,5 @@
 import Image from "next/image"
-import { Play } from "lucide-react"
+import { PlayIcon } from "@solar-icons/react/bold"
 import { cn } from "@/lib/utils"
 import type { GalleryItem } from "../data/galleryData"
 
@@ -54,7 +54,7 @@ export default function BentoGrid({ items, label, onOpen }: BentoGridProps) {
             />
             {isVideo && (
               <span className="absolute inset-0 m-auto flex size-12 items-center justify-center rounded-full bg-primary text-primary-foreground">
-                <Play className="size-5 fill-current" aria-hidden />
+                <PlayIcon className="size-5" aria-hidden />
               </span>
             )}
             {item.title && (

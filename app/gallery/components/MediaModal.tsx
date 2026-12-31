@@ -2,7 +2,11 @@
 
 import { useRef } from "react"
 import Image from "next/image"
-import { ChevronLeft, ChevronRight, X } from "lucide-react"
+import {
+  AltArrowLeftIcon,
+  AltArrowRightIcon,
+  CloseIcon,
+} from "@solar-icons/react/linear"
 import { Dialog } from "radix-ui"
 import { Button } from "@/components/ui/button"
 import type { GalleryItem } from "../data/galleryData"
@@ -89,7 +93,7 @@ export default function MediaModal({
                 aria-label="Previous"
                 onClick={() => onStep(-1)}
               >
-                <ChevronLeft aria-hidden />
+                <AltArrowLeftIcon aria-hidden />
               </Button>
               <Button
                 variant="secondary"
@@ -97,11 +101,11 @@ export default function MediaModal({
                 aria-label="Next"
                 onClick={() => onStep(1)}
               >
-                <ChevronRight aria-hidden />
+                <AltArrowRightIcon aria-hidden />
               </Button>
               <Dialog.Close asChild>
                 <Button variant="ghost" size="icon" aria-label="Close">
-                  <X aria-hidden />
+                  <CloseIcon aria-hidden />
                 </Button>
               </Dialog.Close>
             </div>

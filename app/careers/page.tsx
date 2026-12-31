@@ -1,5 +1,5 @@
 import { Metadata } from "next"
-import { ArrowUpRight } from "lucide-react"
+import { ArrowRightUpIcon } from "@solar-icons/react/linear"
 import { Container, PageHeader, SectionHeading } from "@/components/page-header"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
@@ -121,7 +121,7 @@ export default function CareersPage() {
           <Button asChild size="lg" className="self-start md:self-auto">
             <a href={careersUrl} target="_blank" rel="noopener noreferrer">
               Explore our careers
-              <ArrowUpRight aria-hidden />
+              <ArrowRightUpIcon aria-hidden />
             </a>
           </Button>
         </CardContent>

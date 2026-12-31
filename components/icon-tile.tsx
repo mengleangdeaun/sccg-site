@@ -1,9 +1,9 @@
-import { SccIcon, type SccIconName } from "@/components/scc-icons"
+import { AnimatedIcon, type AnimatedIconName } from "@/components/animated-icon"
 
-export function IconTile({ icon }: { icon: SccIconName }) {
+export function IconTile({ icon }: { icon: AnimatedIconName }) {
   return (
     <span className="flex size-14 items-center justify-center rounded-lg bg-primary-soft">
-      <SccIcon name={icon} />
+      <AnimatedIcon name={icon} />
     </span>
   )
 }
