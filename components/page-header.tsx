@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { ArrowLeftIcon } from "@solar-icons/react/linear"
+import { ArrowLeft } from "lucide-react"
 
 interface PageHeaderProps {
   title: string
@@ -14,7 +14,7 @@ export function PageHeader({ title, description, children }: PageHeaderProps) {
         href="/"
         className="mb-6 inline-flex items-center gap-2 rounded-sm py-1 text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
       >
-        <ArrowLeftIcon className="size-4" aria-hidden />
+        <ArrowLeft className="size-4" aria-hidden />
         Back to home
       </Link>
       <h1 className="text-3xl font-semibold text-balance sm:text-4xl">

@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { ArrowRightIcon } from "@solar-icons/react/linear"
+import { ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Container } from "@/components/page-header"
@@ -55,7 +55,7 @@ export default function AboutSection() {
         <Button asChild variant="secondary" className="mt-8">
           <Link href="/about">
             Learn more
-            <ArrowRightIcon aria-hidden />
+            <ArrowRight aria-hidden />
           </Link>
         </Button>
       </Container>
