@@ -25,7 +25,7 @@
   }
   &:is([data-icon="integrity"], [data-icon="accountability"]) svg {
     animation: icon-pop 0.7s ease-out;
-    & > :nth-child(2) {
+    & > :last-child {
       transform-box: fill-box;
       transform-origin: center;
       animation: icon-stamp 0.7s ease-out 0.5s backwards;
@@ -35,7 +35,7 @@
     transform-origin: 50% 10%;
     animation: icon-tilt 2.4s ease-in-out;
   }
-  &[data-icon="responsibility"] svg > :last-child {
+  &[data-icon="responsibility"] svg > :nth-child(2) {
     animation: icon-lift 1.2s ease-in-out 2;
   }
   &[data-icon="transparency"] svg {

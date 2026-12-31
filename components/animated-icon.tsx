@@ -2,35 +2,35 @@
 
 import { useEffect, useRef } from "react"
 import {
-  Buildings2Icon,
-  CarIcon,
-  ClipboardCheckIcon,
-  EyeIcon,
-  HandHeartIcon,
-  HeartIcon,
-  HeartPulseIcon,
-  JusticeScaleIcon,
-  MagnifierIcon,
-  Rocket2Icon,
-  ShieldCheckIcon,
-  TargetIcon,
-} from "@solar-icons/react/line-duotone"
+  Building2,
+  Car,
+  ClipboardCheck,
+  Eye,
+  HandHeart,
+  Heart,
+  HeartPulse,
+  Rocket,
+  Scale,
+  Search,
+  ShieldCheck,
+  Target,
+} from "lucide-react"
 import { cn } from "@/lib/utils"
 import "./animated-icon.css"
 
 const icons = {
-  vision: EyeIcon,
-  mission: TargetIcon,
-  dream: Rocket2Icon,
-  automotive: CarIcon,
-  building: Buildings2Icon,
-  healthcare: HeartPulseIcon,
-  integrity: ShieldCheckIcon,
-  fairness: JusticeScaleIcon,
-  ethic: HeartIcon,
-  accountability: ClipboardCheckIcon,
-  responsibility: HandHeartIcon,
-  transparency: MagnifierIcon,
+  vision: Eye,
+  mission: Target,
+  dream: Rocket,
+  automotive: Car,
+  building: Building2,
+  healthcare: HeartPulse,
+  integrity: ShieldCheck,
+  fairness: Scale,
+  ethic: Heart,
+  accountability: ClipboardCheck,
+  responsibility: HandHeart,
+  transparency: Search,
 }
 
 export type AnimatedIconName = keyof typeof icons

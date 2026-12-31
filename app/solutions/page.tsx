@@ -1,5 +1,5 @@
 import { Metadata } from "next"
-import { LetterIcon, PhoneRoundedIcon } from "@solar-icons/react/linear"
+import { Mail, Phone } from "lucide-react"
 import { Container, PageHeader, SectionHeading } from "@/components/page-header"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
@@ -135,13 +135,13 @@ export default function SolutionsPage() {
           <div className="flex flex-wrap gap-3">
             <Button asChild size="lg">
               <a href="mailto:sccg.cambodia@gmail.com">
-                <LetterIcon aria-hidden />
+                <Mail aria-hidden />
                 Contact us
               </a>
             </Button>
             <Button asChild size="lg" variant="secondary">
               <a href="tel:+85589222027">
-                <PhoneRoundedIcon aria-hidden />
+                <Phone aria-hidden />
                 +855 89 222 027
               </a>
             </Button>

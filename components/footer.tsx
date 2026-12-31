@@ -1,8 +1,4 @@
-import {
-  LetterIcon,
-  MapPointIcon,
-  PhoneRoundedIcon,
-} from "@solar-icons/react/linear"
+import { Mail, MapPin, Phone } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Container } from "@/components/page-header"
 
@@ -54,7 +50,7 @@ export default function Footer() {
             rel="noopener noreferrer"
             className={`${linkClass} mt-1`}
           >
-            <MapPointIcon aria-hidden />
+            <MapPin aria-hidden />
             View on map
           </a>
         </div>
@@ -64,13 +60,13 @@ export default function Footer() {
           <ul className="mt-1">
             <li>
               <a href="tel:+85589222027" className={linkClass}>
-                <PhoneRoundedIcon aria-hidden />
+                <Phone aria-hidden />
                 +855 (0) 89 222 027
               </a>
             </li>
             <li>
               <a href="mailto:sccg.cambodia@gmail.com" className={linkClass}>
-                <LetterIcon aria-hidden />
+                <Mail aria-hidden />
                 sccg.cambodia@gmail.com
               </a>
             </li>
@@ -101,18 +97,7 @@ export default function Footer() {
       <Container>
         <div className="flex flex-col justify-between gap-1 border-t py-5 text-xs text-muted-foreground sm:flex-row">
           <p>SCC Group Cambodia, a Singapore collaboration</p>
-          <p>
-            © {new Date().getFullYear()} All rights reserved.{" "}
-            {/* The Solar icons' CC BY 4.0 licence asks for this credit. */}
-            <a
-              href="https://creativecommons.org/licenses/by/4.0/"
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline-offset-4 hover:underline"
-            >
-              Solar icons by 480 Design (CC BY 4.0)
-            </a>
-          </p>
+          <p>© {new Date().getFullYear()} All rights reserved.</p>
         </div>
       </Container>
     </footer>
