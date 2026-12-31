@@ -14,7 +14,7 @@ import {
   Rocket2Icon,
   ShieldCheckIcon,
   TargetIcon,
-} from "@solar-icons/react/bold-duotone"
+} from "@solar-icons/react/line-duotone"
 import { cn } from "@/lib/utils"
 import "./animated-icon.css"
 
@@ -85,7 +85,7 @@ export function AnimatedIcon({
       data-icon={name}
       className={cn("animated-icon block size-8 text-primary", className)}
     >
-      <Icon className="size-full" />
+      <Icon className="size-full overflow-visible" strokeWidth={1.25} />
     </span>
   )
 }
