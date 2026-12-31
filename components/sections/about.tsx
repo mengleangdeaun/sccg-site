@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { ArrowRight, Eye, Sparkles, Target } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 import { Button } from "@/components/ui/button"
 import { Card, CardContent } from "@/components/ui/card"
 import { Container } from "@/components/page-header"
@@ -7,17 +7,17 @@ import { IconTile } from "@/components/icon-tile"
 
 const points = [
   {
-    icon: Eye,
+    icon: "vision" as const,
     title: "Vision",
     text: "To make positive changes to the lives of people where we operate our business.",
   },
   {
-    icon: Target,
+    icon: "mission" as const,
     title: "Mission",
     text: "We offer high quality products and services that solve problems to our customers.",
   },
   {
-    icon: Sparkles,
+    icon: "dream" as const,
     title: "The dream",
     text: "SCC Group will be a vibrant international company that combines people with great talents from different culture and expertise to make meaningful and valuable products, services that will improve the quality of life for our customers.",
   },

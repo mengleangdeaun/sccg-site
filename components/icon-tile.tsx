@@ -1,9 +1,9 @@
-import type { LucideIcon } from "lucide-react"
+import { SccIcon, type SccIconName } from "@/components/scc-icons"
 
-export function IconTile({ icon: Icon }: { icon: LucideIcon }) {
+export function IconTile({ icon }: { icon: SccIconName }) {
   return (
-    <span className="flex size-9 items-center justify-center rounded-lg bg-primary-soft text-primary">
-      <Icon className="size-4.5" aria-hidden />
+    <span className="flex size-14 items-center justify-center rounded-lg bg-primary-soft">
+      <SccIcon name={icon} />
     </span>
   )
 }

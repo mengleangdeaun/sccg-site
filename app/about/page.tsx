@@ -1,5 +1,4 @@
 import { Metadata } from "next"
-import { Eye, Sparkles, Target } from "lucide-react"
 import { Container, PageHeader, SectionHeading } from "@/components/page-header"
 import { IconTile } from "@/components/icon-tile"
 import { Card, CardContent } from "@/components/ui/card"
@@ -19,17 +18,17 @@ export const metadata: Metadata = {
 
 const philosophy = [
   {
-    icon: Eye,
+    icon: "vision" as const,
     title: "Vision",
     text: "To make permanent, compounding positive changes to the lives of the people where we operate our business.",
   },
   {
-    icon: Target,
+    icon: "mission" as const,
     title: "Mission",
     text: "We offer high-quality products and services that solve core infrastructure problems for our customers.",
   },
   {
-    icon: Sparkles,
+    icon: "dream" as const,
     title: "The dream",
     text: "SCC Group will be a vibrant international company that combines people with great talents from different culture and expertise to make meaningful and valuable products, services that will improve the quality of life for our customers.",
   },

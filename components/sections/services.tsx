@@ -1,5 +1,5 @@
 import Link from "next/link"
-import { ArrowRight, Building2, Car, HeartPulse } from "lucide-react"
+import { ArrowRight } from "lucide-react"
 import { Container, SectionHeading } from "@/components/page-header"
 import { IconTile } from "@/components/icon-tile"
 import { Card, CardContent } from "@/components/ui/card"
@@ -8,11 +8,11 @@ import { solutionsData } from "@/app/solutions/data/solutionsData"
 
 const sectors = {
   automotive: {
-    icon: Car,
+    icon: "automotive",
     highlights: ["Window film", "Car care & ceramic coating"],
   },
   "building-materials": {
-    icon: Building2,
+    icon: "building",
     highlights: [
       "Heat insulation",
       "Sound insulation",
@@ -25,10 +25,10 @@ const sectors = {
     ],
   },
   healthcare: {
-    icon: HeartPulse,
+    icon: "healthcare",
     highlights: ["Healthcare supplements", "Cough & cold solutions"],
   },
-}
+} as const
 
 export default function ServicesSection() {
   return (
@@ -49,7 +49,7 @@ export default function ServicesSection() {
                   <p className="mt-1 mb-5 text-muted-foreground">
                     {pillar.tagline}
                   </p>
-                  <ChipList items={highlights} />
+                  <ChipList items={[...highlights]} />
                   <Link
                     href={`/solutions#${pillar.anchor}`}
                     className="group mt-auto inline-flex items-center gap-1.5 self-start rounded-sm pt-6 font-medium text-primary underline-offset-4 hover:underline"
