@@ -64,7 +64,7 @@ export const solutionsData: SolutionPillar[] = [
       },
       {
         id: "car-care-ceramic-coating",
-        name: "Car care & Ceramic coating",
+        name: "Car care & ceramic coating",
         slug: "car-care-ceramic-coating",
         tagline: "Molecular surface protection & ultra-gloss detailing",
         description: "Industrial-grade 9H+ nano-ceramic coatings and specialized automotive detailing formulations delivering ultra-hydrophobic water repellency, scratch resistance, and long-lasting paint preservation.",
@@ -89,14 +89,14 @@ export const solutionsData: SolutionPillar[] = [
     subItems: [
       {
         id: "supply-taxonomy",
-        name: "Supply Taxonomy",
+        name: "Supply taxonomy",
         slug: "building-materials",
         tagline: "11 commercial infrastructure verticals",
         description: "Standardized import, supply, and integration logistics across 11 distinct commercial infrastructure verticals operating within the Kingdom of Cambodia."
       },
       {
         id: "commercial-infrastructure",
-        name: "Infrastructure Materials",
+        name: "Infrastructure materials",
         slug: "building-materials",
         tagline: "Insulation, roofing, waterproofing, geosystems & surfacing",
         description: "Heat & sound insulation, roofing sheets, bitumen membranes, geotextiles, and technical surfacing."
@@ -129,7 +129,7 @@ export const solutionsData: SolutionPillar[] = [
       },
       {
         id: "cough-cold-solution",
-        name: "Cough & Cold Solution",
+        name: "Cough & cold solution",
         slug: "cough-cold-solution",
         tagline: "Rapid respiratory comfort & OTC relief",
         description: "Clinically formulated cough syrups, herbal lozenges, and targeted cold symptom relief products manufactured to international GMP standards.",
